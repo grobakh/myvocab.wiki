@@ -22,7 +22,7 @@ value как массив слов позволяет быстрее искат�
 ==Слова и выражения пользователя
 Вариант 1:
 {{{
-{type: "word", land: "en", user: "g@m.r", value: "home"},
-{type: "phrase", land: "en", user: "g@m.r", value: "go on", base: "go"}
+{type: "word", land: "en", user: "googleId1", value: "home"},
+{type: "phrase", land: "en", user: "googleId1", value: "go on", base: "go"}
 }}}
 Для фразы требуется сохранить базу ключа поиска.
